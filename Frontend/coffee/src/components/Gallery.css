@@ -1,0 +1,219 @@
+
+/* =====================================
+   BREW HAVEN - GALLERY SECTION
+===================================== */
+
+.gallery-container {
+    width: 100%;
+    padding: 100px 8%;
+    background: #fffaf3;
+    text-align: center;
+    overflow: hidden;
+
+       animation-name:slideAndfade;
+    animation-duration: 2s;
+    animation-timing-function: ease-out forwards;
+
+}
+
+
+@keyframes slideAndfade{
+    0%{
+        opacity: 0;
+       transform: translateY(-20px);
+    }
+
+    100%{
+       
+        opacity: 1;
+         transform: translateY(0px);
+    }
+}
+
+/* GALLERY TITLE */
+
+.gallery-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 4vw, 52px);
+    font-weight: 700;
+    color: #302117;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+/* TITLE DECORATION */
+
+.gallery-title::after {
+    content: '';
+    display: block;
+
+    width: 65px;
+    height: 3px;
+
+    background: #a65d35;
+
+    margin: 18px auto 0;
+    border-radius: 5px;
+}
+
+/* GALLERY DESCRIPTION */
+
+.gallery-description {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #79695d;
+
+    max-width: 550px;
+    margin: 0 auto 50px;
+}
+
+/* =====================================
+   GALLERY GRID
+===================================== */
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+
+    width: 100%;
+}
+
+/* =====================================
+   GALLERY ITEM
+===================================== */
+
+.gallery-item {
+    position: relative;
+
+    width: 100%;
+    height: 300px;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background: #e8d7c5;
+
+    box-shadow: 0 8px 22px rgba(48, 33, 23, 0.10);
+
+    transition: all 0.4s ease;
+}
+
+/* GALLERY IMAGE */
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.7s ease;
+}
+
+/* HOVER EFFECT */
+
+.gallery-item:hover img {
+    transform: scale(1.12);
+}
+
+/* CARD HOVER */
+
+.gallery-item:hover {
+    box-shadow: 0 15px 30px rgba(48, 33, 23, 0.20);
+    transform: translateY(-6px);
+}
+
+/* IMAGE OVERLAY */
+
+.gallery-item::after {
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(48, 33, 23, 0.35),
+        transparent 60%
+    );
+
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+}
+
+.gallery-item:hover::after {
+    opacity: 1;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .gallery-container {
+        padding: 80px 6%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .gallery-item {
+        height: 260px;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .gallery-container {
+        padding: 70px 6%;
+    }
+
+    .gallery-title {
+        font-size: 35px;
+    }
+
+    .gallery-description {
+        font-size: 13px;
+        margin-bottom: 35px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .gallery-item {
+        height: 230px;
+    }
+
+    .gallery-title {
+        font-size: 30px;
+    }
+}

@@ -1,0 +1,393 @@
+
+/* ================================
+   RESERVATION PAGE - BREW HAVEN
+================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+.reserve-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 7% 80px;
+    background: #f8f5ed;
+    color: #292720;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+
+
+      animation-name:slideAndfade;
+    animation-duration: 2s;
+    animation-timing-function: ease-out forwards;
+}
+
+
+
+@keyframes slideAndfade{
+    0%{
+        opacity: 0;
+       transform: translateY(-20px);
+    }
+
+    100%{
+       
+        opacity: 1;
+         transform: translateY(0px);
+    }
+}
+
+/* ================================
+   RESERVATION HEADING
+================================ */
+
+.reservation-heading {
+    width: 100%;
+    text-align: center;
+    margin: 20px auto 85px;
+}
+
+.reservation-heading .tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #8b674d;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.reservation-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: #292720;
+    margin: 0 0 22px;
+}
+
+.reservation-heading h2 span {
+    color: #98765d;
+    font-style: italic;
+    margin: 22px 21px;
+}
+
+.reservation-heading .para1 {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #77736b;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* ================================
+   INFORMATION WRAPPER
+================================ */
+
+.wrapper {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 55px;
+    padding: 45px 35px;
+    background: #eee8dc;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.wrapper .info-tag {
+    display: block;
+    color: #98765d;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.wrapper h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 400;
+    line-height: 1.35;
+    color: #302a24;
+    margin: 0 0 20px;
+}
+
+.wrapper .para2 {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #77736b;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.wrapper .info-item {
+    display: flex;
+    justify-content: center;
+    color: #98765d;
+    margin-bottom: 12px;
+}
+
+.wrapper em {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #302a24;
+    margin-bottom: 12px;
+}
+
+.wrapper .premium {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 12px 25px;
+    background: #e2d9c9;
+    border-left: 3px solid #98765d;
+    color: #655847;
+    font-size: 14px;
+}
+
+/* ================================
+   INFORMATION ITEMS
+================================ */
+
+.reserve-container > .info-item {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 22px 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #e4ddd1;
+    color: #98765d;
+}
+
+.reserve-container > .info-item svg {
+    flex-shrink: 0;
+}
+
+.reserve-container > .info-item em {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #302a24;
+}
+
+.reserve-container > .info-item span {
+    color: #77736b;
+    font-size: 14px;
+}
+
+/* ================================
+   RESERVATION FORM CONTAINER
+================================ */
+
+.reserve-container .form {
+    width: 100%;
+    max-width: 850px;
+    margin: 65px auto 0;
+    padding: 45px;
+    background: #fffdf8;
+    border: 1px solid #e9e1d4;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(55, 39, 25, 0.07);
+}
+
+.form h3 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    color: #302a24;
+    margin: 0 0 10px;
+}
+
+.form .para3 {
+    color: #898176;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ================================
+   FORM ELEMENTS
+   SINGLE COLUMN LAYOUT
+================================ */
+
+.form form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.form form label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #40372f;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.form form label svg {
+    color: #98765d;
+}
+
+.form form input,
+.form form select,
+.form form textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1px solid #ded5c8;
+    border-radius: 6px;
+    background: #faf8f3;
+    color: #302a24;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form form input::placeholder,
+.form form textarea::placeholder {
+    color: #aaa196;
+}
+
+.form form input:focus,
+.form form select:focus,
+.form form textarea:focus {
+    border-color: #98765d;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(152, 118, 93, 0.12);
+}
+
+.form form select {
+    cursor: pointer;
+}
+
+.form form textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* ================================
+   RESERVATION BUTTON
+================================ */
+
+.reservation-btn {
+    width: 100%;
+    padding: 17px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #302820;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reservation-btn:hover {
+    background: #98765d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(48, 40, 32, 0.15);
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .reserve-container {
+        padding: 85px 5% 50px;
+    }
+
+    .reservation-heading {
+        margin-bottom: 55px;
+    }
+
+    .reservation-heading .tag {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .reservation-heading .para1 {
+        font-size: 14px;
+    }
+
+    .wrapper {
+        padding: 35px 20px;
+        margin-bottom: 35px;
+    }
+
+    .wrapper h3 {
+        font-size: 32px;
+    }
+
+    .wrapper .para2 {
+        font-size: 14px;
+    }
+
+    .reserve-container > .info-item {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 18px 5px;
+    }
+
+    .reserve-container > .info-item span {
+        width: 100%;
+        padding-left: 34px;
+    }
+
+    .reserve-container .form {
+        padding: 30px 20px;
+        margin-top: 45px;
+    }
+
+    .form h3 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .reserve-container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .reservation-heading h2 {
+        font-size: 39px;
+    }
+
+    .wrapper h3 {
+        font-size: 27px;
+    }
+
+    .form {
+        padding: 25px 16px !important;
+    }
+
+    .form form input,
+    .form form select,
+    .form form textarea {
+        font-size: 13px;
+        padding: 13px;
+    }
+
+    .reserve-container > .info-item em {
+        font-size: 15px;
+    }
+}

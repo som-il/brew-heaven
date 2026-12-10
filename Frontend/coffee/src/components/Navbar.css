@@ -1,0 +1,143 @@
+
+/* MAIN NAVBAR */
+
+.container {
+    width: 100%;
+    background-color: #fffaf3;
+    padding: 0 7%;
+    box-shadow: 0 2px 15px rgba(48, 33, 23, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+/* NAV CONTAINER */
+
+.nav-container {
+    max-width: 1250px;
+    height: 85px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #713b25;
+    text-decoration: none;
+}
+
+.logo span {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.logo b {
+    color: #a65d35;
+}
+
+.logo small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 6px;
+    color: #806e60;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-container  {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-container a {
+    text-decoration: none;
+    color: #49362a;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.nav-container  a:hover {
+    color: #a65d35;
+}
+
+/* RESERVE BUTTON */
+
+.nav-container  a:last-child {
+    background-color: #a65d35;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 4px;
+}
+
+.nav-container a:last-child:hover {
+    background-color: #713b25;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 0 5%;
+    }
+
+    .nav-container {
+        height: 75px;
+    }
+
+    .logo span {
+        font-size: 19px;
+    }
+
+    .nav-container {
+        gap: 15px;
+    }
+
+    .nav-container a {
+        font-size: 12px;
+    }
+
+    .nav-container a:last-child {
+        padding: 10px 12px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .nav-container {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 18px 0;
+        gap: 15px;
+    }
+
+    .nav-container  {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .nav-container  a {
+        font-size: 11px;
+    }
+}

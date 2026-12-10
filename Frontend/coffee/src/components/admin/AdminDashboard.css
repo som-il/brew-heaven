@@ -1,0 +1,213 @@
+
+/* General Styling */
+
+.admin-dashboard {
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: #fffaf3;
+    color: #302117;
+    font-family: Arial, sans-serif;
+}
+
+/* Dashboard Heading */
+
+.admin-dashboard h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #302117;
+    margin-bottom: 10px;
+}
+
+.admin-dashboard > p {
+    color: #806f61;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.admin-dashboard h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 35px 0 25px;
+    color: #302117;
+}
+
+/* Error Message */
+
+.admin-dashboard > p:not(:first-of-type) {
+    color: #806f61;
+}
+
+.admin-dashboard > p:has(+ h2) {
+    background: #ffe5e5;
+    color: #b83232;
+    padding: 12px 16px;
+    border-radius: 7px;
+}
+
+/* Reservations Wrapper */
+
+.admin-dashboard > div:last-child {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Individual Reservation Card */
+
+.admin-dashboard > div:last-child > div {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #eadfd3;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(48, 33, 23, 0.06);
+    transition: 0.3s ease;
+}
+
+.admin-dashboard > div:last-child > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(48, 33, 23, 0.12);
+}
+
+/* Customer Name */
+
+.admin-dashboard h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #a65d35;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Reservation Details */
+
+.admin-dashboard > div:last-child > div p {
+    font-size: 14px;
+    color: #806f61;
+    line-height: 1.6;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+/* Buttons */
+
+.admin-dashboard button {
+    padding: 10px 18px;
+    margin: 12px 7px 5px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Confirm Button */
+
+.admin-dashboard button:first-of-type {
+    background: #e2f4e8;
+    color: #267342;
+}
+
+.admin-dashboard button:first-of-type:hover {
+    background: #267342;
+    color: white;
+}
+
+/* Cancel Button */
+
+.admin-dashboard button:nth-of-type(2) {
+    background: #fff0d8;
+    color: #98651b;
+}
+
+.admin-dashboard button:nth-of-type(2):hover {
+    background: #98651b;
+    color: white;
+}
+
+/* Delete Button */
+
+.admin-dashboard .delete-btn {
+    background: #ffe5e5;
+    color: #b83232;
+}
+
+.admin-dashboard .delete-btn:hover {
+    background: #b83232;
+    color: white;
+}
+
+/* Disabled Buttons */
+
+.admin-dashboard button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Horizontal Line */
+
+.admin-dashboard hr {
+    border: none;
+    border-top: 1px solid #eee5dc;
+    margin-top: 20px;
+}
+
+/* Empty Reservations Message */
+
+.admin-dashboard > p:last-child {
+    color: #806f61;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .admin-dashboard {
+        padding: 40px 5%;
+    }
+
+    .admin-dashboard > div:last-child {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .admin-dashboard {
+        padding: 30px 5%;
+    }
+
+    .admin-dashboard h1 {
+        font-size: 29px;
+    }
+
+    .admin-dashboard h2 {
+        font-size: 24px;
+    }
+
+    .admin-dashboard > div:last-child > div {
+        padding: 18px;
+    }
+
+    .admin-dashboard button {
+        padding: 9px 13px;
+        margin-right: 4px;
+    }
+}
+
+.search-input {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
+    margin-bottom: 25px;
+    border: 1px solid #d8c6b5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+    color: #302117;
+    transition: 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #a65d35;
+    box-shadow: 0 0 0 3px rgba(166, 93, 53, 0.12);
+}
