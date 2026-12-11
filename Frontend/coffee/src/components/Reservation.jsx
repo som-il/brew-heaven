@@ -2,6 +2,7 @@ import React from 'react'
 import {Coffee,Users,Clock,CalendarDays} from "lucide-react"
 import { useState } from 'react'
 import './Reservation.css'
+import api_url from './api.js'
 
 function Reservation() {
 
@@ -36,7 +37,7 @@ const time = [
 ]
 
 
-const API_URL = 'http://localhost:2000/reservation'
+//const API_URL = 'http://localhost:2000/reservation'
 
 
 function handleChange(e){
@@ -51,7 +52,7 @@ function onSumbit(e){
 
 async function Reservation(){
     try{
-        let response = await fetch(API_URL,{
+        let response = await fetch(`${api_url}/reservation`,{
             method:'POST',
             headers:{"content-type":"application/json"},
             body:JSON.stringify({

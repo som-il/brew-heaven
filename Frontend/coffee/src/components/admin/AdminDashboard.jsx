@@ -2,6 +2,7 @@ import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useState,useEffect } from 'react'
 import './AdminDashboard.css'
+import api_url from '../api.js'
 
 function AdminDashboard() {
 
@@ -12,7 +13,7 @@ const [loading,setLoading] = useState(false);
 const [searchTerm,setSearchTerm] = useState("")
 
 const navigate = useNavigate();
-const URL = "http://localhost:2000/allReservations"
+//const URL = "http://localhost:2000/allReservations"
 
 
 
@@ -21,7 +22,7 @@ async function updateStatus(id,newStatus){
     const token = localStorage.getItem("adminToken");
 
     try{
-        let response = await fetch(`http://localhost:2000/reservations/${id}/status`,{
+        let response = await fetch(`${api_url}/reservations/${id}/status`,{
             method:"PATCH",
             headers:{"content-type":"application/json",Authorization:`Bearer ${token}`},
             body:JSON.stringify({status:newStatus})
@@ -84,7 +85,7 @@ useEffect(()=>{
         else{
 
             try{
-                const response = await fetch(URL,{
+                const response = await fetch(`${api_url}/allReservations`,{
                     method:"GET",
                     headers:{Authorization:`Bearer ${token}`}
                 })
@@ -138,7 +139,7 @@ async function deleteReservation(id){
     try{
 
 
-    let response = await fetch(`http://localhost:2000/reservations/${id}`,{
+    let response = await fetch(`${api_url}/reservations/${id}`,{
         method:"DELETE",
         headers:{Authorization: `Bearer ${token}`}
         

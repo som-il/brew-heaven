@@ -2,6 +2,7 @@ import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useState } from 'react'
 import './AdminLogin.css'
+import api_url from '../api.js'
 
 function AdminLogin() {
 
@@ -14,12 +15,12 @@ function AdminLogin() {
     
     async function handleLogin(e){
 
-        let URL = "http://localhost:2000/adminLogin"
+        //let URL = "http://localhost:2000/adminLogin"
         e.preventDefault()
         setLoading(true);
 
         try{
-            let response = await fetch(URL,{
+            let response = await fetch(`${api_url}/adminLogin`,{
                 method:"POST",
                 headers:{"content-type":"application/json"},
                 body:JSON.stringify({username,password})
