@@ -34,6 +34,13 @@ db.getConnection((error,connection)=>{
     if(error){
         console.error("Database connection Error",error.code)
          console.error("Database connection Error",error.message)
+         console.error("Database error details :",{
+            code:error.code,
+            message:error.message,
+            syscall:error.syscall,
+            address:error.address,
+            port:error.port
+         })
         return
     }
 
